@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nike | Women's Shoes</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            background: #3b1a1a;
+        }
+
+      
+        header {
+            background: #2c1313;
+            padding: 20px 40px;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position:sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header .logo {
+            font-size: 28px;
+            font-weight: 600;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #da0505;
+             text-decoration: underline;
+        }
+
+       
+        .title {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 40px;
+            font-weight: 600;
+            color: beige;
+        }
+
+       
+        .products {
+            padding: 50px 40px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 40px;
+        }
+
+        .product {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .product:hover {
+            transform: translateY(-10px);
+        }
+
+        .product img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .product h3 {
+            margin: 15px 0 5px;
+            font-size: 20px;
+        }
+
+        .product p {
+            font-size: 18px;
+            color: #333;
+        }
+
+        .product button {
+            margin-top: 10px;
+            padding: 10px 20px;
+            background: #ee9349;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .product button:hover {
+            background: #b82e1c;
+            color: black;
+        }
+         .product img{
+            transition: 0.5s;
+        }
+
+         .product img:hover{
+           transform: scale(1.09);
+         }
+        
+        footer {
+            background: #3a0c0c;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            font-size: 18px;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+        }
+        .foot img{
+            padding-left: 40px;
+            padding-right: 30px;
+            transition: 0.5s;
+        }
+        .foot img:hover{
+            transform: scale(1.25);
+        }
+    </style>
+    <link rel="icon" type="image/x-icon" href="https://www.freeiconspng.com/uploads/red-nike-logos-brands-logotypes-png-24.png">
+</head>
+<body>
+
+    
+    <header>
+        <div class="logo"><img src="https://www.freeiconspng.com/uploads/red-nike-logos-brands-logotypes-png-24.png" alt="" height="40px" width="75px"></div>
+        <nav>
+            <a href="project.html">Home</a>
+            <a href="men.htm">Men</a>
+            <a href="women.html">Women</a>
+            <a href="kid.html">Kids</a>
+        </nav>
+    </header>
+
+    
+    <div class="title">Women's Collection</div>
+
+   
+    <section class="products">
+
+        <div class="product">
+            <img src="https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/56f0f0c4-b3a9-4c75-a68d-057b2c27acd9/W+AIR+FORCE+1+%2707.png">
+            <h3>Air Force 1'07</h3>
+            <p>$110.00</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/3e26df2e-da10-4f05-a2e0-e22372972c0d/WMNS+NIKE+DUNK+LOW.png">
+            <h3>Dunk Low</h3>
+            <p>$95.00</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/d86d3c36-04be-4302-bbb5-8f75ecaa3083/AR+ZM+INFNTY+TR+NXT%25+BOA+2+W.png">
+            <h3>Infinity Tour 2</h3>
+            <p>$130.00</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/f5da621b-7c02-4c28-8cda-5efedb6b1a50/NIKE+SB+PS8.png">
+            <h3>Nike SB PS8</h3>
+            <p>$125.00</p>
+            <button>Add to Cart</button>
+        </div>
+
+    </section>
+
+  
+    <footer class="foot">
+        <a href="https://www.instagram.com/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/2048px-Instagram_icon.png" alt="" height="50px"></a>
+       <a href="https://www.facebook.com/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Facebook_Logo_%282019%29.png/500px-Facebook_Logo_%282019%29.png" alt="" height="50px">
+       </a>
+       <a href="https://x.com/"><img src="https://www.freepnglogos.com/uploads/twitter-x-logo-png/twitter-x-logo-png-9.png" alt="" height="50px"></a>
+    </footer>
+
+</body>
+</html>
